@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:40px 20px;
+        }
+
+        header h1{
+            font-size:40px;
+        }
+
+        header p{
+            margin-top:10px;
+            font-size:18px;
+        }
+
+        section{
+            padding:40px 20px;
+            max-width:1000px;
+            margin:auto;
+        }
+
+        h2{
+            margin-bottom:20px;
+            color:#444;
+            border-bottom:2px solid #333;
+            display:inline-block;
+            padding-bottom:5px;
+        }
+
+        /* About Section */
+        .about{
+            display:flex;
+            align-items:center;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .about img{
+            width:200px;
+            height:200px;
+            border-radius:50%;
+            object-fit:cover;
+            border:4px solid #333;
+        }
+
+        /* Skills */
+        .skills ul{
+            list-style:none;
+            display:flex;
+            flex-wrap:wrap;
+            gap:15px;
+        }
+
+        .skills li{
+            background:#333;
+            color:white;
+            padding:10px 15px;
+            border-radius:5px;
+        }
+
+        /* Projects */
+        .project-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .project{
+            background:white;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .project img{
+            width:100%;
+            height:180px;
+            object-fit:cover;
+        }
+
+        .project-content{
+            padding:15px;
+        }
+
+        /* Resume */
+        .resume a{
+            display:inline-block;
+            padding:12px 20px;
+            background:#333;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        .resume a:hover{
+            background:#555;
+        }
+
+        /* Contact */
+        .contact p{
+            margin:10px 0;
+        }
+
+        footer{
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Your Name</h1>
+        <p>Web Developer | Designer | Programmer</p>
+    </header>
+
+    <!-- About Section -->
+    <section>
+        <h2>About Me</h2>
+
+        <div class="about">
+            <img src="https://via.placeholder.com/200" alt="Profile Image">
+
+            <p>
+                Hello! I am a passionate web developer with skills in HTML,
+                CSS, JavaScript, and responsive web design. I enjoy creating
+                attractive and user-friendly websites and continuously learning
+                new technologies.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills">
+        <h2>Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>Java</li>
+            <li>Responsive Design</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section>
+        <h2>Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project">
+                <img src="https://via.placeholder.com/300x180" alt="Project 1">
+
+                <div class="project-content">
+                    <h3>Portfolio Website</h3>
+
+                    <p>
+                        A personal portfolio website created using HTML and CSS
+                        to showcase my skills and projects.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project">
+                <img src="https://via.placeholder.com/300x180" alt="Project 2">
+
+                <div class="project-content">
+                    <h3>Calculator App</h3>
+
+                    <p>
+                        A simple calculator application developed using
+                        JavaScript for basic arithmetic operations.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project">
+                <img src="https://via.placeholder.com/300x180" alt="Project 3">
+
+                <div class="project-content">
+                    <h3>Online Book Store</h3>
+
+                    <p>
+                        A responsive online bookstore webpage designed with
+                        HTML, CSS, and JavaScript.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="resume">
+        <h2>Resume</h2>
+
+        <p>
+            Click below to download my resume:
+        </p>
+
+        <br>
+
+        <a href="resume.pdf" download>
+            Download Resume
+        </a>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <h2>Contact</h2>
+
+        <p><strong>Email:</strong> yourname@gmail.com</p>
+
+        <p><strong>Phone:</strong> +91 9876543210</p>
+
+        <p><strong>Location:</strong> Andhra Pradesh, India</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Your Name | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
